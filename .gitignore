@@ -1,0 +1,9 @@
+inputs/
+node_modules/
+v2_rev/data/
+v2_rev/results/
+v3_algo/results/
+*.log
+.env*
+__pycache__/
+.venv/
