@@ -1,0 +1,30 @@
+{
+  "title": "每日预算约束下的词汇复习排序：实验代码与汇总结果",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "张广宇",
+      "orcid": "0009-0003-8363-8033"
+    },
+    {
+      "name": "叶秀斌"
+    },
+    {
+      "name": "王铎睿"
+    },
+    {
+      "name": "彭镜澄"
+    },
+    {
+      "name": "郑宇帆"
+    }
+  ],
+  "description": "Analysis scripts and aggregate results for vocabulary review ranking under daily budgets. Code is MIT licensed and aggregate results under results/ are CC BY 4.0. No individual learning histories are included. Full private-data reruns require authorized input records.",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "spaced repetition",
+    "offline evaluation",
+    "review ranking"
+  ]
+}

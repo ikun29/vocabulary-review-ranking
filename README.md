@@ -23,3 +23,11 @@ Use Node 26, npm install, Python 3.12 and pip install -r requirements.txt. Run i
 7. python v2_rev/step4_analyze_all.py
 
 The public scripts use portable paths, the npm package instead of the vendored build and sorted worker output. The archived estimates used the frozen study row order. Finite bootstrap interval endpoints may differ under reordering. The portable restricted pipeline has not been rerun here. Aggregate verification does not require the restricted data.
+
+## Licensing
+Code is MIT licensed. Aggregate results under results/ are CC BY 4.0.
+Third-party software and original datasets retain their own licenses.
+## Release scope
+This repository supports the paper on response models, endpoint scoring and review counts under daily budgets.
+It contains experimental analysis code and cohort aggregates. It does not contain the complete vocabulary application.
+The archive supports aggregate checks. It cannot reproduce private-data fitting without authorized source records.
